@@ -1,12 +1,12 @@
 # KRAKATAU RING GP — Volcano Grand Prix
 
-![bounty](https://make.fun/badge/best-racing-game-20261202-2000.svg)
-![rank](https://make.fun/badge/best-racing-game-20261202-2000/bergtvrs/best-racing-game-20261202-2000/rank.svg)
-![reward](https://make.fun/badge/best-racing-game-20261202-2000/bergtvrs/best-racing-game-20261202-2000/reward.svg)
+[![make.fun · best-racing-game-20261202-2000](https://make.fun/badge/best-racing-game-20261202-2000.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![rank](https://make.fun/badge/best-racing-game-20261202-2000/bergtvrs/best-racing-game-20261202-2000/rank.svg)](https://make.fun/bounty/best-racing-game-20261202-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![reward](https://make.fun/badge/best-racing-game-20261202-2000/bergtvrs/best-racing-game-20261202-2000/reward.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
 
 **6-car grid, 3 laps, 8 corners, drift boost, slipstream, 5 AI rivals, live timing tower** — top-down 2D volcano-circuit racing in vanilla JS (no libraries, no network, no copyrighted assets).
 
-Bounty: https://make.fun/bounty/best-racing-game-20261202-2000
+Entry for the [best-racing-game-20261202-2000 bounty](https://make.fun/bounty/best-racing-game-20261202-2000).
 
 ## The track
 
